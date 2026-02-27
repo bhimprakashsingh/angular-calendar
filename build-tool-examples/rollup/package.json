@@ -23,7 +23,7 @@
     "@types/core-js": "^2.5.0",
     "@types/node": "^10.9.4",
     "lite-server": "^2.4.0",
-    "rollup": "^0.65.0",
+    "rollup": "^2.80.0",
     "rollup-plugin-commonjs": "^9.1.6",
     "rollup-plugin-css-only": "^0.4.0",
     "rollup-plugin-node-resolve": "^3.3.0",
