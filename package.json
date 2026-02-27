@@ -102,7 +102,7 @@
     "mocha": "^5.2.0",
     "moment": "^2.22.2",
     "moment-timezone": "^0.5.23",
-    "ng-packagr": "^4.4.5",
+    "ng-packagr": "^21.2.0",
     "ngx-contextmenu": "^5.1.1",
     "node-sass": "^4.11.0",
     "postcss-cli": "^6.0.1",
